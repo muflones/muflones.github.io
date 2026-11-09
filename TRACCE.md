@@ -77,6 +77,32 @@ Nomi riscritti con località e caratteristiche (es. ramponcini, ferrata); file r
 | t341222906_loch trail cup - 100km | Loch Trail Cup 100 km |
 | t351489219_maga_skyrace | Maga Skyrace |
 
+### Aggiunte — secondo gruppo, 14 percorsi di Matteo Valagussa (da Outdooractive)
+
+| Traccia | File | Distanza · dislivello | Nome originale |
+|---|---|---|---|
+| Anello dei Zoi a Lavis | `anello-dei-zoi-a-lavis.gpx` | 4,2 km · +331 m | zoi ring |
+| Anello della Marzola dall'Altopiano della Vigolana | `anello-della-marzola-dall-altopiano-della-vigolana.gpx` | 15,7 km · +738 m | percorso creato il 31 ott |
+| Calisio da Civezzano | `calisio-da-civezzano.gpx` | 11,2 km · +797 m | calisio da civezzano col |
+| Calisio dai Bolleri | `calisio-dai-bolleri.gpx` | 9,4 km · +547 m | 19032025_calisio |
+| Cima d'Asta, anello panoramico | `cima-d-asta-anello-panoramico.gpx` | 20,6 km · +1.790 m | escursione panoramica ad |
+| Da Levico al colle di Tenna (22 km) | `da-levico-al-colle-di-tenna-22-km.gpx` | 22,5 km · +786 m | il lorenzini 1 |
+| Giro corto da Caldonazzo (10 km) | `giro-corto-da-caldonazzo-10-km.gpx` | 10,3 km · +486 m | giretelo a caldonazzo col |
+| Levico e Forte Col delle Bene (8 km) | `levico-e-forte-col-delle-bene-8-km.gpx` | 8,4 km · +417 m | go maccaferry goooo |
+| Marzola da Susà | `marzola-da-susa.gpx` | 12,2 km · +1.214 m | marzola da susa |
+| Masi della Marzola da Vigolo Vattaro | `masi-della-marzola-da-vigolo-vattaro.gpx` | 21,0 km · +986 m | il lorenzini 2 |
+| Montagna Granda da Zivignago (andata e ritorno) | `montagna-granda-da-zivignago-andata-e-ritorno.gpx` | 16,1 km · +1.173 m | zivignago- montagna granda |
+| Muflonatina da Levico (12 km) | `muflonatina-da-levico-12-km.gpx` | 12,7 km · +351 m | muflonatina 19012026 |
+| Panarotta da Assizzi | `panarotta-da-assizzi.gpx` | 18,4 km · +1.334 m | panarotta da assizzi |
+| Stivo dal Passo Bordala | `stivo-dal-passo-bordala.gpx` | 7,6 km · +826 m | escursione panoramica ad |
+
+### Non aggiunte — secondo gruppo
+| File ricevuto | Motivo |
+|---|---|
+| t284450269_gta_prova_ultrabericus_urban | gara organizzata (Ultrabericus) |
+| t306599305_mochena cimirlo | doppione: già pubblicata come «Da La Mochena al Cimirlo» |
+
+
 ## 2026-10-13
 
 ### Aggiunte
