@@ -232,7 +232,8 @@ await writeFile(join(OUT, 'data', 'index.json'), JSON.stringify(index));
 await writeFile(join(OUT, 'data', 'site.json'), JSON.stringify({
   siteName: config.siteName, siteUrl: config.siteUrl, basePath: BASE, repo: config.repo, branch: config.branch,
   adminEmail: config.adminEmail, home: config.home, limits: config.limits,
-  mapMaxTracks: Number.isInteger(config.mapMaxTracks) && config.mapMaxTracks > 0 ? config.mapMaxTracks : 20,
+  mapMaxTracks: Number.isInteger(config.mapMaxTracks) && config.mapMaxTracks > 0 ? config.mapMaxTracks : 50,
+  placeSearch: config.placeSearch !== false,
 }));
 
 // ---------- report ----------

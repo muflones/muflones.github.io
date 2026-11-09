@@ -2,6 +2,16 @@
 
 Changes to how the site works. Newest first. Track additions and removals are logged in [TRACCE.md](TRACCE.md).
 
+## 1.6.0 — 2026-11-09
+
+### Added
+- **Place search.** Type a place in the search box and press Enter (or the "Cerca … come luogo" button): the map moves there and the list is sorted by distance from it, with "a 2,3 km" on every card. A pin marks the place; the × removes it. Places are looked up with Nominatim (OpenStreetMap) only when asked, at most once per second, and cached in the browser. It can be turned off with `placeSearch: false` in `config.json`.
+- **Browsable map.** The map now draws the tracks inside the area you are looking at, up to `mapMaxTracks` (now 50), nearest to the centre first, and updates as you pan or zoom. A counter on the map says how many tracks are in the area and when to zoom in to see them all.
+- Start points of all matching tracks are shown; when they are close together on screen they merge into a numbered pin that zooms in when clicked.
+
+### Changed
+- The list always contains every track matching the search and filters (still shown 10 at a time with "Mostra altre"); it no longer depends on what the map shows.
+
 ## 1.5.0 — 2026-10-13
 
 ### Added

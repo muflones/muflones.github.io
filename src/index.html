@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="base-path" content="{{BASE}}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.tile.opentopomap.org https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.tile.opentopomap.org https://tile.openstreetmap.org; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com https://nominatim.openstreetmap.org; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>Muflones — tracce del club</title>
 <meta name="description" content="Le tracce GPX del Muflones Trail Running Club: mappa, distanza, dislivello e profilo altimetrico.">
 <link rel="icon" href="{{BASE}}img/favicon.svg" type="image/svg+xml">
@@ -42,8 +42,9 @@
       <label for="q" class="label-caps" data-i18n="search">Cerca</label>
       <div class="search">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#585D55" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <input id="q" class="input" type="search" autocomplete="off" data-i18n-ph="searchPh" placeholder="Nome, tag o autore">
+        <input id="q" class="input" type="search" autocomplete="off" enterkeyhint="search" data-i18n-ph="searchPh" placeholder="Nome, tag o luogo">
       </div>
+      <div id="place-box" class="place-box"></div>
     </div>
     <div class="filters" role="group" data-i18n-aria="filterGroup" aria-label="Filtra per distanza">
       <button type="button" data-filter="all" aria-pressed="true" data-i18n="fAll">Tutte</button>
@@ -51,7 +52,6 @@
       <button type="button" data-filter="mid" aria-pressed="false" data-i18n="fMid">25–60 km</button>
       <button type="button" data-filter="ultra" aria-pressed="false" data-i18n="fUltra">Ultra</button>
     </div>
-    <p class="fineprint" id="map-note" hidden></p>
     <ul class="cards" id="cards"></ul>
     <div id="more-box"></div>
     <a class="drop-cta" href="{{BASE}}proponi/">
@@ -74,6 +74,7 @@
       <span><i class="legend-dot"></i><span data-i18n="legendStarts"></span></span>
       <span><i class="legend-dash"></i><span id="legend-area"></span></span>
     </div>
+    <div class="map-panel map-count" id="map-count" role="status" aria-live="polite"></div>
     <div class="map-panel selected" id="selected" hidden></div>
     <a class="btn to-list" id="to-list" href="#home-title">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg>

@@ -5,7 +5,8 @@
   "repo": "muflones/muflones.github.io",
   "branch": "main",
   "adminEmail": "muflones@proton.me",
-  "mapMaxTracks": 20,
+  "mapMaxTracks": 50,
+  "placeSearch": true,
   "analytics": { "cloudflareToken": "c47a716f198847e5ab3c4f5adb2e19e7" },
   "home": {
     "name": "Levico Terme",

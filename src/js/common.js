@@ -98,6 +98,7 @@ export function icon(name, size = 16) {
     x: ['M6 6l12 12', 'M18 6L6 18'],
     fit: ['M4 9V4h5', 'M20 9V4h-5', 'M4 15v5h5', 'M20 15v5h-5'],
     check: ['M5 12l5 5 9-10'],
+    pin: ['M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z', 'M12 12.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6z'],
   };
   return svg('svg', { width: size, height: size, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' },
     (paths[name] || []).map((d) => svg('path', { d })));

@@ -137,6 +137,22 @@ textarea.input { padding: 10px 12px; resize: vertical; min-height: 70px; }
 .map-hint { position: absolute; inset: 0; z-index: 900; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(27, 30, 26, 0.55); color: #fff; font: 600 16px var(--sans); text-align: center; pointer-events: none; opacity: 0; transition: opacity .2s; }
 .map-hint.is-visible { opacity: 1; }
 
+/* place search + map counter */
+.place-box { display: flex; flex-direction: column; gap: 8px; }
+.place-box:empty { display: none; }
+.place-btn { justify-content: flex-start; width: 100%; white-space: normal; text-align: left; }
+.place-chip { display: flex; align-items: center; gap: 8px; padding: 4px 4px 4px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--ink); font-size: 14px; }
+.place-chip > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.place-chip button { width: 36px; height: 36px; flex-shrink: 0; border: 0; border-radius: 50%; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.place-chip button:hover { background: rgba(0,0,0,.06); }
+.place-alts { font-size: 13px; color: var(--muted); }
+.linklike { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; }
+.dist-badge { flex-shrink: 0; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-hover); font: 500 12px var(--mono); }
+.map-count { left: 50%; top: 16px; transform: translateX(-50%); max-width: min(60%, 440px); padding: 8px 12px; font-size: 13px; text-align: center; }
+.map-count:empty { display: none; }
+.map-count.is-capped { border-color: var(--accent); }
+.place-pin { width: 22px; height: 22px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--accent); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+
 /* Leaflet markers */
 .start-pin { width: 36px; height: 36px; border-radius: 50%; border: 3px solid #fff; background: var(--ink); color: #fff; font: 600 14px/30px var(--mono); text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.3); }
 .start-pin.is-selected { background: var(--accent); }
@@ -286,6 +302,7 @@ fieldset legend { margin-bottom: 8px; }
   .home-list { border-right: 0; overflow: visible; padding: 16px 16px 24px; border-top: 1px solid var(--line); }
   .selected { position: static; margin: 12px 16px 0; flex-wrap: wrap; gap: 12px; padding: 14px 52px 14px 14px; }
   .to-list { display: flex; margin: 12px 16px 8px; }
+  .map-count { top: auto; bottom: 12px; left: 12px; transform: none; max-width: calc(100% - 24px); text-align: left; }
   .selected .sel-prof { display: none; }
   .home-map.has-selection .map-legend { display: none; }
   .page { padding: 16px 16px 40px; gap: 20px; }
