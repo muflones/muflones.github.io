@@ -45,6 +45,18 @@ Regole per i nomi dei file: solo lettere minuscole, numeri e trattini, estension
 
 ---
 
+## Come aggiornare il calendario gare
+
+Le gare sono nel file **`gare/calendario.csv`**, che si apre con Excel, Numbers o Google Fogli.
+
+Colonne: `Start date` (`2027-05-14`; se non si sa ancora il giorno `2027-05`, se non si sa il mese `2027`), `End date` (solo per gare di più giorni), `Race`, `Location` (con la sigla della provincia, es. `Arco, TN`: serve per il filtro per zona; per l'estero basta il nome dello stato), `Distances` (km separati da `;`), `Website or event link` (deve iniziare con `https://`), `Notes`. Se nelle note scrivi «provisional», «TBD», «unverified» o «da confermare», la gara appare come **Da confermare**.
+
+Salva come CSV e caricalo su GitHub come per le tracce (pull request → controllo verde → Merge). Le gare passate spariscono da sole dall'elenco. Chi vuole proporre una gara usa il pulsante «Proponi una gara», che apre un'email già compilata verso l'indirizzo `adminEmail` di `config.json`. `gare/da-verificare.csv` non viene pubblicato: serve da promemoria per gare ancora da identificare.
+
+Ricorda: le **tracce GPX** delle gare organizzate non vanno pubblicate; nel calendario ci sono solo date e link.
+
+---
+
 ## First-time setup
 
 1. **Create the organisation** `muflones` on GitHub (free plan) and, in its settings, require two-factor authentication for members.
@@ -83,6 +95,7 @@ npm run check    # only checks the tracks
 
 ```
 tracks/            the GPX files (+ optional .json with details) — the only thing admins touch
+gare/              race calendar (calendario.csv) → data/gare.json
 src/               pages, styles and scripts
   js/lib/gpx.js    GPX reader/writer — no XML parser, so no entity tricks
   js/lib/stats.js  distance, climbing, climbs, gradient, simplification

@@ -279,6 +279,42 @@ fieldset legend { margin-bottom: 8px; }
 .attach-reminder { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--accent-hover); }
 .clean-box { padding: 14px 16px; border-radius: 10px; border: 1px solid var(--line-strong); display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 
+/* ---------- race calendar ---------- */
+.races-page { max-width: 1040px; }
+.races-head { display: flex; flex-direction: column; gap: 8px; }
+.races-head h1 { font-size: 56px; }
+.races-head p { max-width: 680px; }
+.races-title { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.races-controls { display: grid; grid-template-columns: auto auto; gap: 16px 24px; align-items: end; padding: 16px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+.races-controls > .field:first-child, .races-controls .check { grid-column: 1 / -1; }
+.check { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; }
+.check input { width: 18px; height: 18px; margin: 0; accent-color: var(--ink); }
+#races { display: flex; flex-direction: column; gap: 28px; }
+.race-month { display: flex; flex-direction: column; gap: 12px; }
+.race-month h2 { font-size: 28px; padding-bottom: 6px; border-bottom: 1px solid var(--line-strong); }
+.race-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.race { display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; gap: 18px; align-items: start; padding: 16px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
+.race.is-past { opacity: .6; }
+.race-date { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 76px; padding: 8px 4px; border-radius: 10px; background: var(--ink); color: #fff; text-align: center; }
+.race-date.is-tbd { background: var(--sunk); color: var(--ink); border: 1px dashed var(--line-strong); }
+.race-day { font: 700 30px/1 var(--display); white-space: nowrap; }
+.race-mon { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+.race-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.race-name { font: 700 26px/1.05 var(--display); text-transform: uppercase; overflow-wrap: anywhere; }
+.race-when { font-size: 13px; color: var(--muted); }
+.race-when::first-letter { text-transform: uppercase; }
+.race-where { display: flex; align-items: center; gap: 6px; font-size: 14px; }
+.race-where svg { color: var(--muted); }
+.race-badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.race-badges:empty { display: none; }
+.race-badges .chip { padding: 2px 8px; font-size: 11px; }
+.chip-region { background: var(--sunk); border-color: var(--sunk); }
+.chip-warn { background: var(--accent-soft); border-color: #EBCDBB; color: var(--accent-hover); }
+.race-dists { list-style: none; margin: 2px 0 0; padding: 0; display: flex; gap: 6px; flex-wrap: wrap; }
+.race-dists li { padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line-strong); font: 500 13px var(--mono); }
+.race-notes { font-size: 13px; color: var(--muted); }
+.race-link { align-self: center; }
+
 /* ---------- 404 ---------- */
 .notfound { max-width: 640px; margin: 80px auto; padding: 0 24px; display: flex; flex-direction: column; gap: 16px; }
 
@@ -291,7 +327,8 @@ fieldset legend { margin-bottom: 8px; }
 }
 @media (max-width: 900px) {
   .site-header { padding: 0 12px; gap: 12px; }
-  .brand-sub, .nav { display: none; }
+  .brand-sub { display: none; }
+  .nav a { padding: 8px 10px; font-size: 13px; }
   .header-cta-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .site-header .btn { padding: 0 12px; }
   /* Phones: map first, kept to about half the screen so there is always page to scroll past it. */
@@ -317,5 +354,15 @@ fieldset legend { margin-bottom: 8px; }
   .row2 { grid-template-columns: minmax(0, 1fr); }
   .preview-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .preview-map { height: 280px; }
+  .races-head h1 { font-size: 40px; }
+  .races-controls { grid-template-columns: minmax(0, 1fr); }
+  .race { grid-template-columns: 64px minmax(0, 1fr); gap: 12px; padding: 14px; }
+  .race-date { min-height: 64px; }
+  .race-day { font-size: 24px; }
+  .race-name { font-size: 22px; }
+  .race-link { grid-column: 2; justify-self: start; }
+}
+@media (max-width: 480px) {
+  .brand-name { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }

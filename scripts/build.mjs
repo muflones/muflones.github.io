@@ -12,6 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { parseGpx, writeGpx } from '../src/js/lib/gpx.js';
 import { analyse, profile, simplify, haversine } from '../src/js/lib/stats.js';
+import { buildRaces } from './races.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = join(ROOT, 'src');
@@ -236,9 +237,15 @@ await writeFile(join(OUT, 'data', 'site.json'), JSON.stringify({
   placeSearch: config.placeSearch !== false,
 }));
 
+// ---------- race calendar (gare/*.csv) ----------
+const races = await buildRaces(ROOT, { errors, warnings });
+await writeFile(join(OUT, 'data', 'gare.json'), JSON.stringify(races));
+
 // ---------- report ----------
 const report = [
   `### Tracks: ${built.length} ok${errors.length ? `, ${errors.length} problem(s)` : ''}`,
+  '',
+  `Race calendar: ${races.length} race(s)`,
   '',
   '| Track | Distance | Gain | Highest | Author |',
   '|---|---|---|---|---|',

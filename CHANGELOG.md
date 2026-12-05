@@ -2,6 +2,16 @@
 
 Changes to how the site works. Newest first. Track additions and removals are logged in [TRACCE.md](TRACCE.md).
 
+## 1.7.0 — 2026-12-05
+
+### Added
+- **Race calendar** at `/gare/` ("Gare" in the menu), from `gare/calendario.csv`. One list grouped by month, with search, filters by area and distance, and a link to each race's website. Past races are hidden automatically; races with a provisional date are marked "Da confermare".
+- **"Proponi una gara"** button: opens an email to `adminEmail` with a template (name, date, place, distances, website).
+- The build turns the CSV file into `data/gare.json` and checks dates and links (a date it can't read stops the deploy, like a bad track).
+
+### Changed
+- On phones the menu stays visible (Percorsi · Gare); on very narrow screens the logo shows without the name.
+
 ## 1.6.0 — 2026-11-09
 
 ### Added
